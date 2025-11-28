@@ -11,14 +11,14 @@ const users: User[] = [
 export const fakeApi = {
     async getUsers() {
         console.log('Fetching users from fakeApi...');
-        await new Promise(resolve => setTimeout(resolve, 800));
+        await new Promise(resolve => setTimeout(resolve, 2000));
         return [...users];
     },
 
     async addUsers(name: string) {
 
         console.log('Adding users from fakeApi...');
-        await new Promise(resolve => setTimeout(resolve, 800));
+        await new Promise(resolve => setTimeout(resolve, 2000));
         const newUser = {id: Date.now(), name}
         users.push(newUser)
         return [...users];
